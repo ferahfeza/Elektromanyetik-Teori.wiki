@@ -1,4 +1,4 @@
-# Welcome to the Elektromagnetic Theory wiki page!
+# Welcome to the Electromagnetic Theory wiki page!
 
 ***
 
