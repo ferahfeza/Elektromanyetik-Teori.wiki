@@ -1,1 +1,1 @@
-[Documant Page](https://ferahfeza.github.io/Elektromanyetik-Teori/)
+[Github Page](https://ferahfeza.github.io/Elektromanyetik-Teori/)
